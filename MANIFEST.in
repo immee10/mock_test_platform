@@ -1,0 +1,2 @@
+include README.md
+recursive-include mock_test_platform *.json *.js *.css *.html *.py *.txt
