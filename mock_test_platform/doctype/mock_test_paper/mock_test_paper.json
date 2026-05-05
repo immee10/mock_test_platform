@@ -1,0 +1,25 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Test Paper",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "field:test_name",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1, "write": 1, "create": 1},
+    {"role": "Question Manager", "read": 1, "write": 1, "create": 1},
+    {"role": "Student", "read": 1}
+  ],
+  "fields": [
+    {"fieldname": "test_name", "label": "Test Name", "fieldtype": "Data", "reqd": 1, "unique": 1},
+    {"fieldname": "series", "label": "Series", "fieldtype": "Link", "options": "Mock Test Series", "reqd": 1},
+    {"fieldname": "duration_minutes", "label": "Duration Minutes", "fieldtype": "Int", "reqd": 1, "default": 60},
+    {"fieldname": "total_marks", "label": "Total Marks", "fieldtype": "Float", "read_only": 1},
+    {"fieldname": "passing_marks", "label": "Passing Marks", "fieldtype": "Float", "default": 0},
+    {"fieldname": "available_from", "label": "Available From", "fieldtype": "Datetime"},
+    {"fieldname": "available_until", "label": "Available Until", "fieldtype": "Datetime"},
+    {"fieldname": "is_published", "label": "Published", "fieldtype": "Check", "default": 0},
+    {"fieldname": "questions", "label": "Questions", "fieldtype": "Table", "options": "Mock Test Paper Question"}
+  ]
+}

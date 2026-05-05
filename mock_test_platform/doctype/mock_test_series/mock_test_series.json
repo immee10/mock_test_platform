@@ -1,0 +1,25 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Test Series",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "field:series_name",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1, "write": 1, "create": 1},
+    {"role": "Student", "read": 1}
+  ],
+  "fields": [
+    {"fieldname": "series_name", "label": "Series Name", "fieldtype": "Data", "reqd": 1, "unique": 1},
+    {"fieldname": "institute", "label": "Institute", "fieldtype": "Link", "options": "Mock Institute Profile", "reqd": 1},
+    {"fieldname": "test_type", "label": "Test Type", "fieldtype": "Select", "options": "Unit Based\nChapter Based\nTopic Based\nSubject Based\nFull Length\nPrevious Year Question Paper", "reqd": 1},
+    {"fieldname": "subject", "label": "Subject", "fieldtype": "Data"},
+    {"fieldname": "chapter", "label": "Chapter", "fieldtype": "Data"},
+    {"fieldname": "topic", "label": "Topic", "fieldtype": "Data"},
+    {"fieldname": "unit", "label": "Unit", "fieldtype": "Data"},
+    {"fieldname": "is_paid", "label": "Paid Series", "fieldtype": "Check", "default": 1},
+    {"fieldname": "enabled", "label": "Enabled", "fieldtype": "Check", "default": 1},
+    {"fieldname": "description", "label": "Description", "fieldtype": "Text Editor"}
+  ]
+}

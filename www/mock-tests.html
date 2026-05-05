@@ -1,0 +1,31 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<h1>Available Mock Tests</h1>
+<div id="mock-tests-root" class="test-list"></div>
+<script>
+frappe.ready(function () {
+  const escapeHtml = function (value) {
+    return String(value || "").replace(/[&<>"']/g, function (char) {
+      return {"&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#039;"}[char];
+    });
+  };
+  frappe.call({
+    method: "mock_test_platform.api.tests.get_available_tests",
+    callback: function (response) {
+      const root = document.getElementById("mock-tests-root");
+      const tests = response.message || [];
+      root.innerHTML = tests.map(test => `
+        <article class="test-row">
+          <div>
+            <strong>${escapeHtml(test.test_name)}</strong>
+            <span>${escapeHtml(test.test_type || "")}</span>
+          </div>
+          <a class="btn btn-primary" href="/test-attempt/${encodeURIComponent(test.name)}">Start</a>
+        </article>
+      `).join("") || "<p>No tests are available right now.</p>";
+    }
+  });
+});
+</script>
+{% endblock %}

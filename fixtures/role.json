@@ -1,0 +1,22 @@
+[
+  {
+    "doctype": "Role",
+    "role_name": "Institute Admin",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "Question Manager",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "Student",
+    "desk_access": 0
+  },
+  {
+    "doctype": "Role",
+    "role_name": "Education Admin",
+    "desk_access": 1
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Payment Order",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "format:MPO-.#####",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1},
+    {"role": "Student", "read": 1, "create": 1}
+  ],
+  "fields": [
+    {"fieldname": "student", "label": "Student", "fieldtype": "Link", "options": "User", "reqd": 1},
+    {"fieldname": "subscription_plan", "label": "Subscription Plan", "fieldtype": "Link", "options": "Mock Subscription Plan", "reqd": 1},
+    {"fieldname": "amount", "label": "Amount", "fieldtype": "Currency", "reqd": 1},
+    {"fieldname": "currency", "label": "Currency", "fieldtype": "Link", "options": "Currency", "default": "INR"},
+    {"fieldname": "payment_request", "label": "Payment Request", "fieldtype": "Link", "options": "Payment Request"},
+    {"fieldname": "gateway_reference", "label": "Gateway Reference", "fieldtype": "Data"},
+    {"fieldname": "status", "label": "Status", "fieldtype": "Select", "options": "Pending\nPaid\nFailed\nRefunded", "default": "Pending"}
+  ]
+}

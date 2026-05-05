@@ -1,0 +1,13 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<section class="login-surface">
+  <h1>Institute Login</h1>
+  <form method="POST" action="/api/method/login">
+    <input type="email" name="usr" placeholder="Institute email" autocomplete="username" required>
+    <input type="password" name="pwd" placeholder="Password" autocomplete="current-password" required>
+    <input type="hidden" name="redirect-to" value="/app/mock-test-platform">
+    <button type="submit">Login</button>
+  </form>
+</section>
+{% endblock %}

@@ -1,0 +1,23 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Subscription Plan",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "field:plan_name",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1, "write": 1, "create": 1},
+    {"role": "Student", "read": 1}
+  ],
+  "fields": [
+    {"fieldname": "plan_name", "label": "Plan Name", "fieldtype": "Data", "reqd": 1, "unique": 1},
+    {"fieldname": "institute", "label": "Institute", "fieldtype": "Link", "options": "Mock Institute Profile", "reqd": 1},
+    {"fieldname": "series", "label": "Included Series", "fieldtype": "Link", "options": "Mock Test Series"},
+    {"fieldname": "duration_months", "label": "Duration Months", "fieldtype": "Int", "default": 1, "reqd": 1},
+    {"fieldname": "price", "label": "Price", "fieldtype": "Currency", "reqd": 1},
+    {"fieldname": "currency", "label": "Currency", "fieldtype": "Link", "options": "Currency", "default": "INR"},
+    {"fieldname": "enabled", "label": "Enabled", "fieldtype": "Check", "default": 1},
+    {"fieldname": "description", "label": "Description", "fieldtype": "Text"}
+  ]
+}

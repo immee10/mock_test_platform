@@ -1,0 +1,21 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Student Subscription",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "format:MSS-.#####",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1},
+    {"role": "Student", "read": 1}
+  ],
+  "fields": [
+    {"fieldname": "student", "label": "Student", "fieldtype": "Link", "options": "User", "reqd": 1},
+    {"fieldname": "subscription_plan", "label": "Subscription Plan", "fieldtype": "Link", "options": "Mock Subscription Plan", "reqd": 1},
+    {"fieldname": "starts_on", "label": "Starts On", "fieldtype": "Date", "reqd": 1},
+    {"fieldname": "ends_on", "label": "Ends On", "fieldtype": "Date", "reqd": 1},
+    {"fieldname": "payment_order", "label": "Payment Order", "fieldtype": "Link", "options": "Mock Payment Order"},
+    {"fieldname": "status", "label": "Status", "fieldtype": "Select", "options": "Active\nExpired\nCancelled", "default": "Active"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Student Profile",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "field:user",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1, "write": 1, "create": 1},
+    {"role": "Student", "read": 1, "write": 1}
+  ],
+  "fields": [
+    {"fieldname": "user", "label": "User", "fieldtype": "Link", "options": "User", "reqd": 1, "unique": 1},
+    {"fieldname": "full_name", "label": "Full Name", "fieldtype": "Data", "reqd": 1},
+    {"fieldname": "mobile", "label": "Mobile", "fieldtype": "Data"},
+    {"fieldname": "institute", "label": "Institute", "fieldtype": "Link", "options": "Mock Institute Profile"},
+    {"fieldname": "target_exam", "label": "Target Exam", "fieldtype": "Data"},
+    {"fieldname": "status", "label": "Status", "fieldtype": "Select", "options": "Active\nBlocked", "default": "Active"}
+  ]
+}

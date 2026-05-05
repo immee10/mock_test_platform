@@ -1,0 +1,18 @@
+{
+  "allow_roles": [
+    {
+      "role": "Education Admin"
+    },
+    {
+      "role": "Institute Admin"
+    }
+  ],
+  "documentation_url": "",
+  "idx": 0,
+  "is_complete": 0,
+  "module": "Mock Test Platform",
+  "steps": [],
+  "subtitle": "Configure institutes, question banks, tests, subscriptions, and result analysis.",
+  "success_message": "Mock Test Platform is ready.",
+  "title": "Mock Test Platform"
+}

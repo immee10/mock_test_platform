@@ -1,0 +1,33 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Question",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "format:MQ-.#####",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1, "write": 1, "create": 1},
+    {"role": "Question Manager", "read": 1, "write": 1, "create": 1}
+  ],
+  "fields": [
+    {"fieldname": "institute", "label": "Institute", "fieldtype": "Link", "options": "Mock Institute Profile", "reqd": 1},
+    {"fieldname": "question_type", "label": "Question Type", "fieldtype": "Select", "options": "Objective\nSubjective\nNumerical", "default": "Objective", "reqd": 1},
+    {"fieldname": "question_text", "label": "Question Text", "fieldtype": "Text Editor", "reqd": 1},
+    {"fieldname": "option_a", "label": "Option A", "fieldtype": "Text"},
+    {"fieldname": "option_b", "label": "Option B", "fieldtype": "Text"},
+    {"fieldname": "option_c", "label": "Option C", "fieldtype": "Text"},
+    {"fieldname": "option_d", "label": "Option D", "fieldtype": "Text"},
+    {"fieldname": "correct_option", "label": "Correct Option", "fieldtype": "Select", "options": "\nA\nB\nC\nD"},
+    {"fieldname": "solution", "label": "Solution", "fieldtype": "Text Editor"},
+    {"fieldname": "subject", "label": "Subject", "fieldtype": "Data", "reqd": 1},
+    {"fieldname": "chapter", "label": "Chapter", "fieldtype": "Data"},
+    {"fieldname": "topic", "label": "Topic", "fieldtype": "Data"},
+    {"fieldname": "unit", "label": "Unit", "fieldtype": "Data"},
+    {"fieldname": "difficulty", "label": "Difficulty", "fieldtype": "Select", "options": "Easy\nMedium\nHard", "default": "Medium"},
+    {"fieldname": "source_type", "label": "Source Type", "fieldtype": "Select", "options": "Original\nPrevious Year"},
+    {"fieldname": "exam_year", "label": "Exam Year", "fieldtype": "Int"},
+    {"fieldname": "marks", "label": "Marks", "fieldtype": "Float", "default": 1},
+    {"fieldname": "negative_marks", "label": "Negative Marks", "fieldtype": "Float", "default": 0}
+  ]
+}

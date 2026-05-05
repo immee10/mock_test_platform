@@ -1,0 +1,20 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Institute Profile",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "field:institute_name",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1, "write": 1, "create": 1}
+  ],
+  "fields": [
+    {"fieldname": "institute_name", "label": "Institute Name", "fieldtype": "Data", "reqd": 1, "unique": 1},
+    {"fieldname": "owner_user", "label": "Owner User", "fieldtype": "Link", "options": "User", "reqd": 1},
+    {"fieldname": "contact_email", "label": "Contact Email", "fieldtype": "Data"},
+    {"fieldname": "phone", "label": "Phone", "fieldtype": "Data"},
+    {"fieldname": "website", "label": "Website", "fieldtype": "Data"},
+    {"fieldname": "status", "label": "Status", "fieldtype": "Select", "options": "Active\nSuspended", "default": "Active"}
+  ]
+}

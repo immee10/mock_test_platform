@@ -1,0 +1,39 @@
+.login-surface {
+  max-width: 360px;
+  margin: 48px auto;
+}
+
+.login-surface form {
+  display: grid;
+  gap: 12px;
+}
+
+.login-surface input,
+.login-surface button {
+  min-height: 42px;
+  padding: 8px 12px;
+}
+
+.test-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.test-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-color, #d8d8d8);
+}
+
+.test-row div {
+  display: grid;
+  gap: 4px;
+}
+
+.test-row span {
+  color: var(--text-muted, #6b7280);
+}

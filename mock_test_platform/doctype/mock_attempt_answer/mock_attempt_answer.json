@@ -1,0 +1,16 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Attempt Answer",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "istable": 1,
+  "permissions": [],
+  "fields": [
+    {"fieldname": "question", "label": "Question", "fieldtype": "Link", "options": "Mock Question", "reqd": 1},
+    {"fieldname": "selected_option", "label": "Selected Option", "fieldtype": "Select", "options": "\nA\nB\nC\nD"},
+    {"fieldname": "written_answer", "label": "Written Answer", "fieldtype": "Text Editor"},
+    {"fieldname": "is_correct", "label": "Is Correct", "fieldtype": "Check", "read_only": 1},
+    {"fieldname": "marks_awarded", "label": "Marks Awarded", "fieldtype": "Float", "read_only": 1},
+    {"fieldname": "time_spent_seconds", "label": "Time Spent Seconds", "fieldtype": "Int"}
+  ]
+}

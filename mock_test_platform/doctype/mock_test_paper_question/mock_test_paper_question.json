@@ -1,0 +1,13 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Test Paper Question",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "istable": 1,
+  "permissions": [],
+  "fields": [
+    {"fieldname": "question", "label": "Question", "fieldtype": "Link", "options": "Mock Question", "reqd": 1},
+    {"fieldname": "marks", "label": "Marks", "fieldtype": "Float", "default": 1},
+    {"fieldname": "negative_marks", "label": "Negative Marks", "fieldtype": "Float", "default": 0}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "doctype": "DocType",
+  "name": "Mock Test Attempt",
+  "module": "Mock Test Platform",
+  "custom": 0,
+  "is_submittable": 0,
+  "autoname": "format:MTA-.#####",
+  "permissions": [
+    {"role": "Education Admin", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Institute Admin", "read": 1},
+    {"role": "Student", "read": 1, "write": 1, "create": 1}
+  ],
+  "fields": [
+    {"fieldname": "student", "label": "Student", "fieldtype": "Link", "options": "User", "reqd": 1},
+    {"fieldname": "test_paper", "label": "Test Paper", "fieldtype": "Link", "options": "Mock Test Paper", "reqd": 1},
+    {"fieldname": "status", "label": "Status", "fieldtype": "Select", "options": "In Progress\nSubmitted\nExpired\nCancelled", "default": "In Progress"},
+    {"fieldname": "started_at", "label": "Started At", "fieldtype": "Datetime"},
+    {"fieldname": "submitted_at", "label": "Submitted At", "fieldtype": "Datetime"},
+    {"fieldname": "duration_minutes", "label": "Duration Minutes", "fieldtype": "Int"},
+    {"fieldname": "ends_at", "label": "Ends At", "fieldtype": "Datetime", "read_only": 1},
+    {"fieldname": "time_taken_seconds", "label": "Time Taken Seconds", "fieldtype": "Int", "read_only": 1},
+    {"fieldname": "answers", "label": "Answers", "fieldtype": "Table", "options": "Mock Attempt Answer"},
+    {"fieldname": "score", "label": "Score", "fieldtype": "Float", "read_only": 1},
+    {"fieldname": "total_marks", "label": "Total Marks", "fieldtype": "Float", "read_only": 1},
+    {"fieldname": "passing_marks", "label": "Passing Marks", "fieldtype": "Float"},
+    {"fieldname": "correct_answers", "label": "Correct Answers", "fieldtype": "Int", "read_only": 1},
+    {"fieldname": "wrong_answers", "label": "Wrong Answers", "fieldtype": "Int", "read_only": 1},
+    {"fieldname": "unattempted", "label": "Unattempted", "fieldtype": "Int", "read_only": 1},
+    {"fieldname": "accuracy_percent", "label": "Accuracy Percent", "fieldtype": "Percent", "read_only": 1},
+    {"fieldname": "result_status", "label": "Result Status", "fieldtype": "Select", "options": "\nPassed\nFailed"}
+  ]
+}
